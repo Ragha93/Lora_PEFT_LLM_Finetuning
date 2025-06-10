@@ -1,0 +1,8 @@
+
+# Virtual environment
+venv/
+env/
+ENV/
+/BKP1
+.virtualenv/
+.venv/

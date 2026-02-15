@@ -1,4 +1,4 @@
-# LoRA Fine-tuning Notebooks (Beginner Friendly)
+# LoRA Fine-tuning Notebooks 
 
 This workspace contains two notebooks that share the same Python environment:
 
